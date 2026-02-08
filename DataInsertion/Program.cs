@@ -25,7 +25,7 @@ class Program
 
         InsertDataGeneric(excelData, tableName, connectionString);
 
-        Console.WriteLine("✅ Data inserted successfully.");
+        Console.WriteLine($"Data inserted successfully Table Name : {tableName} , sheetName : {sheetName}.");
     }
 
 
